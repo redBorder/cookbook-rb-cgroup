@@ -43,6 +43,14 @@ action :add do
         action :create
         verify false
         triggers_reload true # Single daemon-reload
+        # A running service only moves to its slice (and gets the limits) when restarted: without this it
+        # stays in system.slice until the next reboot. try-restart leaves stopped services alone.
+        notifies :run, "execute[rbcgroup_try_restart_#{unit_name}]", :delayed
+      end
+
+      execute "rbcgroup_try_restart_#{unit_name}" do
+        command "systemctl try-restart #{unit_name}.service"
+        action :nothing
       end
     end
   end
