@@ -1,6 +1,11 @@
 cookbook-rb-cgroup CHANGELOG
 ===============
 
+## 2.1.0
+
+  - manegron
+    - [c88663b] Restart running services when their cgroup drop-in changes
+
 ## 2.0.1
 
   - manegron
