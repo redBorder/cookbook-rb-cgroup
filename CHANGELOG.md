@@ -1,6 +1,14 @@
 cookbook-rb-cgroup CHANGELOG
 ===============
 
+## 2.2.0
+
+  - Miguel Negrón
+    - [3642096] Merge pull request #13 from redBorder/bugfix/cgroup_try_restart_missing_unit
+  - manegron
+    - [3642096] Merge pull request #13 from redBorder/bugfix/cgroup_try_restart_missing_unit
+    - [04fab9a] Only try-restart active units after a cgroup drop-in change
+
 ## 2.1.0
 
   - manegron
