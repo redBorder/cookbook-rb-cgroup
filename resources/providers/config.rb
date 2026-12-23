@@ -50,6 +50,9 @@ action :add do
 
       execute "rbcgroup_try_restart_#{unit_name}" do
         command "systemctl try-restart #{unit_name}.service"
+        # Only running services need the restart. The unit may not exist on this node
+        # (opscode-erchef only exists on the chef-server primary): try-restart fails with 5
+        only_if "systemctl is-active --quiet #{unit_name}.service"
         action :nothing
       end
     end
