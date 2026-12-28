@@ -1,6 +1,13 @@
 cookbook-rb-cgroup CHANGELOG
 ===============
 
+## 2.2.1
+
+  - Miguel Negrón
+    - [276bdf5] Merge pull request #14 from redBorder/feature/sbom
+  - manegron
+    - [276bdf5] Generate the SBOM and the vulnerability report of each release
+
 ## 2.2.0
 
   - Miguel Negrón
