@@ -1,6 +1,13 @@
 cookbook-rb-cgroup CHANGELOG
 ===============
 
+## 2.2.4
+
+  - Miguel Negrón
+    - [0a20bb7] Merge pull request #20 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [ec07098] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.2.3
 
   - Miguel Negrón
