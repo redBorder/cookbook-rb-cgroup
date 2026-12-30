@@ -1,6 +1,13 @@
 cookbook-rb-cgroup CHANGELOG
 ===============
 
+## 2.2.3
+
+  - Miguel Negrón
+    - [80defdd] Merge pull request #19 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [8a2648d] Update the pinned actions to their Node 24 versions
+
 ## 2.2.2
 
   - Miguel Negrón
